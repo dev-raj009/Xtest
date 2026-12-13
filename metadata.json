@@ -1,0 +1,6 @@
+{
+  "name": "SelectionWay",
+  "description": "SelectionWay — Live & Recorded Batches, Chapter Lectures, and PDF Study Notes",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
